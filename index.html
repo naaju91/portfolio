@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fathimathu Najiya — Full Stack PHP Web Developer</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #111111;
+      --muted: #444444;
+      --line: #111111;
+      --rule: #cfcfcf;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 44px 20px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 2px solid var(--line);
+      padding-bottom: 18px;
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 30px;
+      letter-spacing: 0.4px;
+    }
+    .role {
+      margin: 0 0 10px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+    .contact {
+      font-size: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+    }
+    .contact a {
+      color: var(--fg);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line);
+    }
+    nav {
+      margin: 14px 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+    nav a {
+      color: var(--fg);
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 36px;
+    }
+    h2 {
+      margin: 0 0 16px;
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 6px;
+    }
+    .capabilities {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 8px 22px;
+      padding: 0;
+      margin: 0;
+      list-style: disc;
+      padding-left: 18px;
+      font-size: 14px;
+    }
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .filter-btn {
+      background: var(--bg);
+      color: var(--fg);
+      border: 1px solid var(--line);
+      padding: 6px 12px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--fg);
+      color: var(--bg);
+    }
+    .project-block {
+      border-top: 1px solid var(--rule);
+      padding: 18px 0;
+    }
+    .project-block:last-child {
+      border-bottom: 1px solid var(--rule);
+    }
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .project-title {
+      margin: 0;
+      font-size: 19px;
+    }
+    .project-meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .sub-block {
+      margin: 12px 0 0;
+    }
+    .sub-block h4 {
+      margin: 0 0 4px;
+      font-size: 15px;
+    }
+    .note {
+      margin: 6px 0 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    ul {
+      margin: 4px 0 0;
+      padding-left: 20px;
+      font-size: 14px;
+    }
+    li {
+      margin-bottom: 3px;
+    }
+    .links-inline {
+      margin: 4px 0 6px;
+      padding-left: 20px;
+      font-size: 14px;
+    }
+    footer {
+      border-top: 2px solid var(--line);
+      padding-top: 16px;
+      font-size: 14px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    footer a {
+      color: var(--fg);
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>FATHIMATHU NAJIYA</h1>
+      <p class="role">Full Stack PHP Web Developer</p>
+      <div class="contact">
+        <span>Kuwait</span>
+        <a href="tel:+96599670494">+965-99670494</a>
+        <a href="mailto:naaju91@gmail.com">naaju91@gmail.com</a>
+        <a href="https://linkedin.com/in/fathimathu-najiya-71412183" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <nav aria-label="Primary">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#portfolio">Project Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section id="capabilities">
+      <h2>Core Technical Capabilities</h2>
+      <ul class="capabilities">
+        <li>PHP Web Application Development</li>
+        <li>CodeIgniter Development</li>
+        <li>MySQL and PostgreSQL</li>
+        <li>REST API Development</li>
+        <li>Third-party API Integration</li>
+        <li>Postman API Testing</li>
+        <li>Payment Gateway and SMS Integration</li>
+        <li>Healthcare and Clinic Management Systems</li>
+        <li>HRMS and Employee Management Systems</li>
+        <li>CRM and Ticket Management Systems</li>
+        <li>E-commerce Development</li>
+        <li>Role-Based Access Control</li>
+        <li>Manual Software Testing</li>
+        <li>SEO and Website Analytics</li>
+        <li>Excel Reporting and Documentation</li>
+      </ul>
+    </section>
+
+    <section id="portfolio">
+      <h2>Project Portfolio</h2>
+      <div class="filter-bar" role="group" aria-label="Filter projects by region">
+        <button class="filter-btn active" data-filter="all" type="button">All (11)</button>
+        <button class="filter-btn" data-filter="kuwait" type="button">Kuwait (8)</button>
+        <button class="filter-btn" data-filter="india" type="button">India (3)</button>
+      </div>
+
+      <!-- 1. Al Daman Vehicle Inspection -->
+      <article class="project-block" data-region="kuwait">
+        <div class="project-header">
+          <h3 class="project-title">1. Al Daman Vehicle Inspection, Kuwait</h3>
+          <span class="project-meta">Company Website Redevelopment | October 2026 – Present</span>
+        </div>
+        <ul>
+          <li>Website redevelopment using PHP and CodeIgniter 4.</li>
+          <li>Custom administration panel with role-based access permissions.</li>
+          <li>VIP appointment booking module with branch-based availability.</li>
+          <li>Vehicle collection booking functionality.</li>
+          <li>Online careers and job application module.</li>
+          <li>Website SEO improvements and analytics planning.</li>
+          <li>Testing, troubleshooting and website maintenance.</li>
+        </ul>
+      </article>
+
+      <!-- 2. Jarallah German Specialized Clinic -->
+      <article class="project-block" data-region="kuwait">
+        <div class="project-header">
+          <h3 class="project-title">2. Jarallah German Specialized Clinic, Kuwait</h3>
+          <span class="project-meta">Healthcare Systems, Portals &amp; IT Operations</span>
+        </div>
+
+        <div class="sub-block">
+          <h4>Healthcare Department Portals</h4>
+          <ul>
+            <li>Developed separate portals for Urology, General Surgery, Plastic Surgery and other departments.</li>
+            <li>Doctor, nurse and admin dashboards with role-based permissions.</li>
+            <li>Patient search and medical history access through InstaHMS APIs.</li>
+            <li>Consultation entries, prescriptions, next visits and follow-ups.</li>
+            <li>Nursing notes and laboratory report access.</li>
+            <li>Surgery information, OT details and payment information.</li>
+            <li>Doctor and department master management.</li>
+            <li>Doctor stamp uploads for consultation and laboratory documents.</li>
+            <li>FullCalendar integration and doctor-wise surgery schedules.</li>
+            <li>Dashboard statistics and management reports.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>Home Visit &amp; Laboratory Management Portal</h4>
+          <ul>
+            <li>Patient registration and appointment booking.</li>
+            <li>Test selection, appointment time and location management.</li>
+            <li>Area-based nurse and driver assignment.</li>
+            <li>Service charge configuration.</li>
+            <li>Driver print documents.</li>
+            <li>SMS notifications to patients, nurses and drivers.</li>
+            <li>Daily, monthly, agent-wise and nurse-wise reports.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>Online Vaccination Registration</h4>
+          <ul>
+            <li>Developed online vaccination registration forms.</li>
+            <li>Implemented online approval workflows.</li>
+            <li>Added next-date scheduling functionality.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>Laboratory Report Notification System</h4>
+          <ul>
+            <li>Automated SMS notifications when laboratory reports were ready.</li>
+            <li>Generated report links for patients to access their reports online.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>External Laboratory Portal</h4>
+          <ul>
+            <li>Developed a portal for external clinics referring patients for laboratory tests.</li>
+            <li>Enabled clinic users to search their patients and access laboratory reports.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>Online Appointment Booking</h4>
+          <ul>
+            <li>Developed online appointment booking functionality.</li>
+            <li>Integrated KNET payment gateway.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>WhatsApp Campaign Management</h4>
+          <ul>
+            <li>Integrated Callbell API.</li>
+            <li>Developed a WhatsApp campaign management module for creating and managing campaigns.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>IT Asset Management System</h4>
+          <ul>
+            <li>Developed asset inventory and master management.</li>
+            <li>Managed asset categories, equipment and accessories.</li>
+            <li>Developed employee asset request functionality.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>Centralized Reporting &amp; Analytics</h4>
+          <ul>
+            <li>Developed user-friendly reports using operational and billing data.</li>
+            <li>Added department-wise, doctor-wise and other filtered summaries.</li>
+            <li>Supported management reporting and analysis.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>Corporate Website</h4>
+          <ul>
+            <li>Developed Jarallah Group corporate website.</li>
+            <li>Bilingual English and Arabic content.</li>
+            <li>Custom administration panel and content management.</li>
+            <li>SEO improvements.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>Additional Technical Responsibilities</h4>
+          <ul>
+            <li>Third-party API testing and troubleshooting using Postman.</li>
+            <li>PostgreSQL data retrieval and integration with MySQL applications.</li>
+            <li>Technical support and training for doctors, nurses and receptionists.</li>
+            <li>InstaHMS support, including billing and centre-related assistance.</li>
+            <li>Basic firewall checks, user account management, printer troubleshooting and system support.</li>
+            <li>Excel reporting, documentation and PowerPoint presentations.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 3. Elite Medical Kuwait -->
+      <article class="project-block" data-region="kuwait">
+        <div class="project-header">
+          <h3 class="project-title">3. Elite Medical Kuwait</h3>
+          <span class="project-meta"><a href="https://elitemedicalkw.com" target="_blank" rel="noopener">elitemedicalkw.com</a></span>
+        </div>
+
+        <div class="sub-block">
+          <h4>Corporate Website</h4>
+          <ul>
+            <li>Designed and developed a bilingual English and Arabic business website.</li>
+            <li>Developed a custom admin panel and content management functionality.</li>
+            <li>Performed SEO and website optimization activities.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>Employee Management System (HRMS)</h4>
+          <ul>
+            <li>Employee registration with unique employee numbers.</li>
+            <li>Employee profile, photograph and signature management.</li>
+            <li>Online employee forms and department head approval workflows.</li>
+            <li>Employee, department head and admin dashboards.</li>
+            <li>Leave management and leave balance checking.</li>
+            <li>Salary calculation and attendance checking.</li>
+            <li>Casual leave, certificates, incident reports, leave encashment and overtime requests.</li>
+            <li>Role-based user and permission management.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>Visitor Complaint Management</h4>
+          <ul>
+            <li>Developed a QR-code-based complaint submission system.</li>
+            <li>Created an administration dashboard to review and resolve complaints.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>CRM and PBX Integration</h4>
+          <ul>
+            <li>Integrated PBX incoming call history into the CRM backend.</li>
+            <li>Displayed caller details and information about the department or reception handling calls.</li>
+            <li>Implemented call status, follow-up and completion tracking.</li>
+            <li>Integrated InstaHMS APIs to retrieve patient details and previous visit information.</li>
+            <li>Enabled access to laboratory reports.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>IT Asset Management</h4>
+          <ul>
+            <li>Developed asset categories, brands, models and equipment management.</li>
+            <li>Implemented inventory tracking and employee asset requests.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>Ticket Management System</h4>
+          <ul>
+            <li>Developed centralized ticket creation and tracking.</li>
+            <li>Included ticket number, department, category, priority, status and assigned staff.</li>
+            <li>Supported file numbers, email details, descriptions and expected closing dates.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 4. HumanCare Kuwait -->
+      <article class="project-block" data-region="kuwait">
+        <div class="project-header">
+          <h3 class="project-title">4. HumanCare Kuwait</h3>
+          <span class="project-meta">humancareq8.com (Archived / Inactive)</span>
+        </div>
+        <div class="sub-block">
+          <h4>Bilingual E-commerce Website</h4>
+          <ul>
+            <li>Designed and developed an e-commerce website.</li>
+            <li>Created English and Arabic website pages and content.</li>
+            <li>Worked on website SEO and content optimization.</li>
+            <li>Set up Google Analytics and Google Search Console.</li>
+            <li>Created and submitted XML sitemap.</li>
+            <li>Created social media business pages and managed content.</li>
+          </ul>
+          <p class="note">The website is currently inactive because the client no longer requires it.</p>
+        </div>
+      </article>
+
+      <!-- 5. Joya Clinic Kuwait -->
+      <article class="project-block" data-region="kuwait">
+        <div class="project-header">
+          <h3 class="project-title">5. Joya Clinic Kuwait</h3>
+          <span class="project-meta"><a href="https://joya.q8clinic.com" target="_blank" rel="noopener">joya.q8clinic.com</a></span>
+        </div>
+        <div class="sub-block">
+          <h4>Clinic Management Portal</h4>
+          <ul>
+            <li>Developed a live clinic management web application using CodeIgniter 4 and MySQL.</li>
+            <li>Patient registration and management.</li>
+            <li>Appointment management.</li>
+            <li>Doctor and department management.</li>
+            <li>Patient visit history.</li>
+            <li>Billing and service charge management.</li>
+            <li>Doctor collection and revenue reports.</li>
+            <li>User Day Book reports.</li>
+            <li>Patient, visit history, service, service-detail and bill-detail reports.</li>
+            <li>Dashboard statistics, appointment statistics and charts.</li>
+            <li>User management and access control.</li>
+            <li>Clinic configuration and master settings, including specialties, services, service groups, subgroups, departments and ratesheet types.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 6. TLC Laboratory, Kuwait -->
+      <article class="project-block" data-region="kuwait">
+        <div class="project-header">
+          <h3 class="project-title">6. TLC Laboratory, Kuwait</h3>
+          <span class="project-meta">Laboratory Reporting and Analytics Portal</span>
+        </div>
+        <ul>
+          <li>Developed a custom administration panel connected to InstaHMS APIs.</li>
+          <li>Enabled patient search and display of patient information.</li>
+          <li>Retrieved laboratory reports through APIs.</li>
+          <li>Displayed reports across multiple patient visits.</li>
+          <li>Enabled doctors to review laboratory reports from different visits.</li>
+          <li>Extracted laboratory test values and displayed graphical trends across visits.</li>
+          <li>Supported comparison of test values to identify increases and decreases.</li>
+        </ul>
+      </article>
+
+      <!-- 7. Lifeline Kuwait -->
+      <article class="project-block" data-region="kuwait">
+        <div class="project-header">
+          <h3 class="project-title">7. Lifeline Kuwait</h3>
+          <span class="project-meta"><a href="https://lifelinekw.com" target="_blank" rel="noopener">lifelinekw.com</a></span>
+        </div>
+        <div class="sub-block">
+          <h4>E-commerce Website</h4>
+          <ul>
+            <li>Developed an e-commerce website.</li>
+            <li>Performed SEO activities and website optimization.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 8. Thakkara Kuwait -->
+      <article class="project-block" data-region="kuwait">
+        <div class="project-header">
+          <h3 class="project-title">8. Thakkara Kuwait</h3>
+          <span class="project-meta">Purchase Request Management Portal</span>
+        </div>
+        <ul>
+          <li>Developed a purchase request management system.</li>
+          <li>Created item and category masters.</li>
+          <li>Developed branch management.</li>
+          <li>Implemented three user roles: Main Admin, Requestor and Purchaser.</li>
+          <li>Enabled branch requestors to select items and quantities and submit purchase requests.</li>
+          <li>Enabled purchasers to review submitted requests.</li>
+          <li>Developed individual branch reports and consolidated quantity reports across branches.</li>
+        </ul>
+      </article>
+
+      <!-- 9. Nika Online Pvt. Ltd., India -->
+      <article class="project-block" data-region="india">
+        <div class="project-header">
+          <h3 class="project-title">9. Nika Online Pvt. Ltd., India</h3>
+          <span class="project-meta">E-commerce, Matrimonial Portals, CRM &amp; APIs</span>
+        </div>
+
+        <div class="sub-block">
+          <h4>AbayaKart — abayakart.com (E-commerce Website)</h4>
+          <ul>
+            <li>Complete frontend and backend development.</li>
+            <li>Payment gateway and SMS integration.</li>
+            <li>Website SEO and content creation.</li>
+            <li>Social media business page creation and management.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>Matrimonial Portals</h4>
+          <ul class="links-inline">
+            <li>waytoniklah.com</li>
+            <li>zawj.com</li>
+            <li>keralamarriage.com</li>
+            <li>keralanikah.com</li>
+          </ul>
+          <ul>
+            <li>Developed complete frontend and backend functionality for matrimonial platforms, including profile-related features and SEO activities.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>Call Centre Management Portal</h4>
+          <ul>
+            <li>Developed a backend portal for call centre staff.</li>
+            <li>Enabled profile search and updates.</li>
+            <li>Implemented profile status management based on calls.</li>
+            <li>Supported call follow-up tracking.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>Mobile Application APIs</h4>
+          <ul>
+            <li>Developed backend REST APIs supporting iOS and Android applications.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 10. Alzon, India -->
+      <article class="project-block" data-region="india">
+        <div class="project-header">
+          <h3 class="project-title">10. Alzon, India</h3>
+          <span class="project-meta">Web Portals, HRMS &amp; APIs</span>
+        </div>
+
+        <div class="sub-block">
+          <h4>E-commerce and Business Websites</h4>
+          <ul>
+            <li>Developed dynamic e-commerce websites.</li>
+            <li>Developed business and corporate websites.</li>
+            <li>Built custom backend administration panels.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>HR and Employee Management Applications</h4>
+          <ul>
+            <li>Developed HR portals and employee management applications.</li>
+            <li>Assisted with attendance verification and certificate checking.</li>
+          </ul>
+        </div>
+
+        <div class="sub-block">
+          <h4>Mobile Application APIs</h4>
+          <ul>
+            <li>Developed backend APIs for iOS and Android applications.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- 11. Ellowmedia, India -->
+      <article class="project-block" data-region="india">
+        <div class="project-header">
+          <h3 class="project-title">11. Ellowmedia, India</h3>
+          <span class="project-meta">Web Developer Internship – 2015</span>
+        </div>
+        <ul>
+          <li>Assisted in business website development.</li>
+          <li>Gained practical experience in web development.</li>
+        </ul>
+      </article>
+    </section>
+
+    <footer id="contact">
+      <span>Fathimathu Najiya — Kuwait</span>
+      <span>
+        <a href="tel:+96599670494">+965-99670494</a> &nbsp;|&nbsp;
+        <a href="mailto:naaju91@gmail.com">naaju91@gmail.com</a> &nbsp;|&nbsp;
+        <a href="https://linkedin.com/in/fathimathu-najiya-71412183" target="_blank" rel="noopener">LinkedIn</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const blocks = document.querySelectorAll('.project-block');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        blocks.forEach((block) => {
+          const match = filter === 'all' || block.dataset.region === filter;
+          block.classList.toggle('hidden', !match);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
